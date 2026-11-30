@@ -226,6 +226,12 @@ export function toGroupNav(
 // ── Study Notes ──────────────────────────────────────────────
 export const studyNotes: LandingCard[] = [
   note(
+    'GH-500 Study Notes',
+    'GitHub Advanced Security — exam prep notes covering all GH-500 domains.',
+    'https://marcogrimaldi29.com/gh-500-study-notes/',
+    ['🎖️ Specialty Level', '📄 6 Skills'],
+  ),
+  note(
     'GH-200 Study Notes',
     'GitHub Actions — exam prep notes covering all GH-200 domains.',
     'https://marcogrimaldi29.com/gh-200-study-notes/',

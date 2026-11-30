@@ -41,6 +41,7 @@ export const spokes: Spoke[] = [
   { slug: 'ai-103-study-notes', title: 'AI-103 Study Notes', translated: false },
   { slug: 'gh-200-study-notes', title: 'GH-200 Study Notes', translated: false },
   { slug: 'gh-300-study-notes', title: 'GH-300 Study Notes', translated: false },
+  { slug: 'gh-500-study-notes', title: 'GH-500 Study Notes', translated: false },
   { slug: 'gh-900-study-notes', title: 'GH-900 Study Notes', translated: false },
   { slug: 'gh-600-study-notes', title: 'GH-600 Study Notes', translated: false },
   { slug: 'ms-102-study-notes', title: 'MS-102 Study Notes', translated: false },
