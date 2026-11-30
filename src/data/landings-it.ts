@@ -82,6 +82,12 @@ const review = (title: string, description: string, href: string, meta: string[]
 // ── Appunti di studio ────────────────────────────────────────
 export const studyNotesIt: LandingCard[] = [
   note(
+    'GH-500 Appunti',
+    'GitHub Advanced Security — appunti su tutti i domini dell’esame GH-500.',
+    'https://marcogrimaldi29.com/gh-500-study-notes/',
+    ['🎖️ Livello Specialty', '📄 6 Competenze'],
+  ),
+  note(
     'GH-200 Appunti',
     'GitHub Actions — appunti su tutti i domini dell’esame GH-200.',
     'https://marcogrimaldi29.com/gh-200-study-notes/',
