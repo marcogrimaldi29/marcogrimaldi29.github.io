@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { spokeSitemapUrls } from '@data/spokes';
+import { assertSpokesListed } from '@data/spoke-coverage';
 
 /**
  * Legacy `/sitemap.xml` — kept alive for the switch from the Jekyll site.
@@ -17,6 +18,7 @@ import { spokeSitemapUrls } from '@data/spokes';
  */
 export const GET: APIRoute = ({ site }) => {
   const origin = (site ?? new URL('https://marcogrimaldi29.com')).origin;
+  assertSpokesListed(origin);
   const sitemaps = [`${origin}/sitemap-0.xml`, ...spokeSitemapUrls(origin)];
 
   const body = [
