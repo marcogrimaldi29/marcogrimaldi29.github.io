@@ -23,6 +23,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          # Nothing in this job pushes, so don't leave the token in .git/config.
+          persist-credentials: false
 
       - uses: actions/setup-node@v7
         with:
@@ -42,9 +45,9 @@ jobs:
         run: npm run format:check
 
       - name: Build (Astro + Pagefind)
+        # No analytics ID here on purpose: only deploy.yml gets the secret, so
+        # this build (and the audits that load it) never reports visits.
         run: npm run build
-        env:
-          PUBLIC_UMAMI_WEBSITE_ID: ${{ secrets.UMAMI_WEBSITE_ID }}
 
       - name: Upload build for audits
         uses: actions/upload-artifact@v7
@@ -61,6 +64,9 @@ jobs:
     continue-on-error: true
     steps:
       - uses: actions/checkout@v7
+        with:
+          # Nothing in this job pushes, so don't leave the token in .git/config.
+          persist-credentials: false
 
       - uses: actions/setup-node@v7
         with:
@@ -88,7 +94,7 @@ jobs:
         continue-on-error: true
 
       - name: Link check (lychee)
-        uses: lycheeverse/lychee-action@v2
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           args: --config lychee.toml --no-progress './dist/**/*.html'
           fail: false

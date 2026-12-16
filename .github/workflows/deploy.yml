@@ -17,10 +17,11 @@ on:
     branches: [master]
   workflow_dispatch:
 
+# Least privilege: the build job runs `npm ci` (third-party install scripts)
+# and only needs to read the repo. Pages-write and the OIDC token are granted
+# to the deploy job alone, which runs no repository code.
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 # Only one deploy at a time; let an in-progress deploy finish rather than
 # cancelling it (avoids publishing a half-built site).
@@ -37,6 +38,8 @@ jobs:
         with:
           # Full history so the CV "updated" pill can read the last commit date.
           fetch-depth: 0
+          # Nothing in this job pushes, so don't leave the token in .git/config.
+          persist-credentials: false
 
       - uses: actions/setup-node@v7
         with:
@@ -68,6 +71,9 @@ jobs:
     name: Deploy
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
