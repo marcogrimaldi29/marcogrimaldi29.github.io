@@ -61,7 +61,6 @@ const linkedinUrl = `https://www.linkedin.com/in/${profile.social.linkedin}/`;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="generator" content={Astro.generator} />
 
     {/* Apply the saved theme before paint so there's no flash of the wrong
         theme. Dark is the default (the brand's dark-first identity); only an
@@ -102,8 +101,18 @@ const linkedinUrl = `https://www.linkedin.com/in/${profile.social.linkedin}/`;
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
+    {/* The website ID has to be in the page for the tracker to work (it is a
+        public identifier, not a credential). data-domains keeps the tracker
+        silent anywhere but the production host, so copies of the page, forks
+        and local previews cannot send visits under this ID. */}
     {umamiId && (
-      <script is:inline defer src="https://cloud.umami.is/script.js" data-website-id={umamiId} />
+      <script
+        is:inline
+        defer
+        src="https://cloud.umami.is/script.js"
+        data-website-id={umamiId}
+        data-domains={profile.domain}
+      />
     )}
   </head>
   <body>
