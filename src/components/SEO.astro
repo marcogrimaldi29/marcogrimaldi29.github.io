@@ -45,6 +45,22 @@ const homeUrl = new URL('/', site).href;
 // results). Every other page is a WebPage that points back at it.
 const isRootHome = canonicalPath === '/';
 
+// Every locale's home page passes a generic nav label as its title ("Home",
+// "Startseite", …), which on its own is all a link preview or a search result
+// would show. Name the person and role there instead: it is what a name search
+// matches, and it reads the same in all four languages.
+const isHome = basePath === '/';
+const pageTitle = isHome ? `${profile.name} · ${profile.role}` : title;
+
+// Open Graph wants language_TERRITORY (en_US), not the bare BCP 47 tag the
+// rest of the site uses; the other locales are announced as alternates.
+const ogLocales: Record<Locale, string> = {
+  en: 'en_US',
+  it: 'it_IT',
+  es: 'es_ES',
+  de: 'de_DE',
+};
+
 // hreflang alternates for every locale + x-default.
 const alternates = locales.map((l) => ({
   lang: l,
@@ -74,7 +90,7 @@ const jsonLd =
     ? {
         '@context': 'https://schema.org',
         '@type': 'Article',
-        headline: title,
+        headline: pageTitle,
         description,
         url: canonical,
         inLanguage: locale,
@@ -95,7 +111,7 @@ const jsonLd =
       : {
           '@context': 'https://schema.org',
           '@type': 'WebPage',
-          name: title,
+          name: pageTitle,
           description,
           url: canonical,
           inLanguage: locale,
@@ -104,7 +120,7 @@ const jsonLd =
         };
 ---
 
-<title>{title} - {profile.title}</title>
+<title>{pageTitle} - {profile.title}</title>
 <meta name="description" content={description} />
 
 {/* A noindex page states no canonical and no hreflang: both are indexing
@@ -128,15 +144,20 @@ const jsonLd =
 {/* Open Graph */}
 <meta property="og:type" content={type} />
 <meta property="og:site_name" content={profile.title} />
-<meta property="og:title" content={title} />
+<meta property="og:title" content={pageTitle} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonical} />
 <meta property="og:image" content={imageUrl} />
-<meta property="og:locale" content={locale} />
+<meta property="og:locale" content={ogLocales[locale]} />
+{locales
+  .filter((l) => l !== locale)
+  .map((l) => (
+    <meta property="og:locale:alternate" content={ogLocales[l]} />
+  ))}
 
 {/* Twitter */}
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content={title} />
+<meta name="twitter:title" content={pageTitle} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={imageUrl} />
 

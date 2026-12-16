@@ -23,7 +23,8 @@ export interface Spoke {
 // robots.txt is honoured only at the domain root, so each spoke's own
 // /<slug>/robots.txt is ignored. A spoke missing here is still crawlable via
 // hub links, but loses its sitemap. Keep it in sync with the `note()`/`dive()`
-// cards in landings*.ts — every spoke linked there belongs here.
+// cards and the published projects in landings*.ts — every spoke linked there
+// belongs here. The build enforces this (see spoke-coverage.ts).
 export const spokes: Spoke[] = [
   { slug: 'az-305-study-notes', title: 'AZ-305 Study Notes', translated: false },
   { slug: 'az-305-data-analytics', title: 'AZ-305 Data Analytics', translated: false },
