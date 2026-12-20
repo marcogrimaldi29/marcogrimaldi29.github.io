@@ -368,6 +368,10 @@ export const certifications: CertCategory[] = [
     brand: 'Microsoft',
     items: [
       {
+        name: 'Manage GitHub secret scanning by using GitHub Copilot (2026)',
+        url: msVerify('C8E5F9B209B70158'),
+      },
+      {
         name: 'Implement a Real-Time Intelligence solution with Microsoft Fabric (2026)',
         url: msVerify('4192AF310DC399CC'),
       },
