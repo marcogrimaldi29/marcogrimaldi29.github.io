@@ -218,11 +218,19 @@ interface MicrosoftCert {
 
 const microsoftCerts: MicrosoftCert[] = [
   {
+    code: 'GH-500',
+    title: 'GitHub Advanced Security',
+    year: 2026,
+    credId: 'EBE9189922DBC7A0',
+    badge: 14,
+    brand: 'GitHub',
+  },
+  {
     code: 'GH-600',
     title: 'GitHub Agentic AI Developer',
     year: 2026,
     credId: '4103C539AB348712',
-    badge: 14,
+    badge: 15,
     brand: 'GitHub',
   },
   {
@@ -230,7 +238,7 @@ const microsoftCerts: MicrosoftCert[] = [
     title: 'GitHub Copilot',
     year: 2026,
     credId: 'BF224CE9B86C2160',
-    badge: 15,
+    badge: 16,
     brand: 'GitHub',
   },
   {
@@ -238,7 +246,7 @@ const microsoftCerts: MicrosoftCert[] = [
     title: 'GitHub Foundations',
     year: 2026,
     credId: 'B792B975A880525B',
-    badge: 16,
+    badge: 17,
     brand: 'GitHub',
   },
   {
@@ -573,6 +581,7 @@ export const technicalSkills: SkillCategory[] = [
     skills: [
       { name: 'Cloud Security', level: 'Advanced' },
       { name: 'Cybersecurity', level: 'Advanced' },
+      { name: 'DevSecOps (GitHub Advanced Security)', level: 'Advanced' },
       { name: 'Identity & Access Management (IAM)', level: 'Advanced' },
       { name: 'Microsoft Defender XDR & Purview', level: 'Advanced' },
       { name: 'Risk Assessment & Compliance', level: 'Advanced' },

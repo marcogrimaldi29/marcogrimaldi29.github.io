@@ -229,7 +229,7 @@ export const studyNotes: LandingCard[] = [
     'GH-500 Study Notes',
     'GitHub Advanced Security — exam prep notes covering all GH-500 domains.',
     'https://marcogrimaldi29.com/gh-500-study-notes/',
-    ['🎖️ Specialty Level', '📄 6 Skills'],
+    ['🎖️ Specialty Level', '📄 6 Skills', '✅ Passed'],
   ),
   note(
     'GH-200 Study Notes',

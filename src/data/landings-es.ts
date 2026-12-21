@@ -85,7 +85,7 @@ export const studyNotesEs: LandingCard[] = [
     'GH-500 Apuntes',
     'GitHub Advanced Security — apuntes sobre todos los dominios del examen GH-500.',
     'https://marcogrimaldi29.com/gh-500-study-notes/',
-    ['🎖️ Nivel Specialty', '📄 6 Competencias'],
+    ['🎖️ Nivel Specialty', '📄 6 Competencias', '✅ Aprobado'],
   ),
   note(
     'GH-200 Apuntes',
