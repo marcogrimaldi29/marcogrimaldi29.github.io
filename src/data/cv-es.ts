@@ -27,25 +27,25 @@ export const experienceEs: CvEntry[] = [
     ],
   },
   {
-    role: 'L2 Managed Services Engineer & Technical Knowledge Manager',
+    role: 'L2 Collaboration & Communications Engineer',
     org: 'NTT DATA',
     meta: ['Madrid (Remoto)', '2023 – 2025'],
     points: [
-      'Soporte técnico de Nivel 2 para Microsoft Teams, M365 y entornos Azure, además de la infraestructura de Cloud Voice.',
-      'Resolución de problemas complejos de reuniones de Teams, llamadas, integraciones, red e infraestructura cloud, con escalado a N3 o al proveedor cuando es necesario.',
-      'Supervisión del estado y el rendimiento de los sistemas, con identificación y resolución proactiva de posibles incidencias.',
-      'Colaboración con equipos de TI y proveedores para implementar cambios o resolver problemas complejos en Teams y Cloud Voice.',
-      'Gestión del ciclo de vida de la base de conocimiento: redacción, revisión y mantenimiento de documentación, artículos y guías de resolución de problemas.',
+      'Soporte de Nivel 2 para los servicios de colaboración y comunicaciones de un líder mundial en tecnología industrial, desde la infraestructura de Microsoft Teams y Cloud Voice hasta el ecosistema de puesto de trabajo de Microsoft 365, incluidos identidad, SharePoint y OneDrive.',
+      'Subject Matter Expert (SME) en soluciones de colaboración e infraestructura de Cloud Voice, desde la calidad de llamadas hasta el enrutamiento de voz y la red subyacente, tras una rápida curva de aprendizaje respaldada por las certificaciones MS-700 y MS-721.',
+      'Gestión de incidencias críticas dentro del proceso de Incident Management, colaborando habitualmente con equipos N3 y proveedores en casos complejos para restablecer el servicio, y supervisión del estado de los servicios para detectar a tiempo posibles problemas.',
+      'Knowledge Manager de Microsoft Teams, con la gestión del ciclo de vida de la base de conocimiento: redacción, revisión y mantenimiento de documentación, artículos y guías de resolución de problemas para ayudar al equipo a resolver incidencias de forma más rápida y coherente.',
     ],
   },
   {
-    role: 'App/Cloud Support Associate',
+    role: 'Service Desk Analyst',
     org: 'Accenture',
     meta: ['Sevilla (Remoto)', '2021 – 2023'],
     points: [
-      'Soporte de TI en alemán, inglés y español por teléfono, correo electrónico y web.',
-      'Resolución de incidencias y solicitudes de servicio con herramientas ITSM siguiendo los procesos ITIL.',
-      'Competente en Azure, Azure AD, Active Directory, Exchange, IaaS, Identity and Access Management, Intune, MFA, Microsoft 365, redes, PaaS, PowerShell, SaaS, SAP, SCCM, seguridad y cumplimiento, Windows 10/11.',
+      'Primer punto de contacto para los usuarios finales de un líder mundial en tecnología para el sector de los viajes, con soporte de TI omnicanal (teléfono, chat, correo electrónico y web) en cuatro idiomas: alemán, inglés, español e italiano.',
+      'Resolución directa de incidencias y solicitudes de servicio en el primer contacto en lugar de limitarse a derivar llamadas: tras una rápida curva de aprendizaje, uno de los top performers del service desk la mayoría de los meses, con un CSAT y un volumen de tickets resueltos sobresalientes de forma constante.',
+      'Diagnóstico de problemas de amplio alcance en entornos híbridos cloud y on-premises y en configuraciones de trabajo híbrido, desde redes, VPN y telefonía de Cisco hasta endpoints, VDI, cifrado de disco y aplicaciones corporativas heredadas, con escalado a los equipos resolutores solo cuando es necesario.',
+      'Atención de solicitudes de identidad y acceso en Microsoft Entra ID (Azure AD) y Active Directory y soporte de los ecosistemas de Microsoft 365 y Azure, para mantener una plantilla híbrida segura y productiva.',
     ],
   },
   {
@@ -53,17 +53,19 @@ export const experienceEs: CvEntry[] = [
     org: 'Idiomas Carlos V',
     meta: ['Sevilla (Presencial)', '2021'],
     points: [
-      'Docencia de alemán para el programa de Educador Infantil del Ministerio de Trabajo de Baja Sajonia.',
-      'Contribución a la gestión del proyecto Erasmus+ KA2.',
+      'Docencia de alemán a alumnos adultos del programa de Educador Infantil del Ministerio de Trabajo de Baja Sajonia, en un itinerario inmersivo desde el nivel principiante (A1) hasta el B1 (MCER).',
+      'Preparación de los alumnos para el certificado B1 necesario para trabajar en el sector de la educación infantil en Alemania, con una tasa de certificación del 100%.',
+      'Contribución a la gestión de un proyecto de cooperación Erasmus+ KA2 financiado por la UE, con la curación de los recursos didácticos del proyecto.',
     ],
   },
   {
-    role: 'Profesor de Lenguas Extranjeras',
+    role: 'Profesor y Formador de Lenguas Extranjeras',
     org: 'Studiamo Insieme',
     meta: ['Roma (Híbrido)', '2019 – 2021'],
     points: [
-      'Enseñanza y tutorización de estudiantes en alemán, italiano, inglés y español, de forma presencial y remota.',
-      'Especialización en estudiantes con Necesidades Educativas Especiales.',
+      'Preparación de estudiantes y profesionales para aprobar exámenes de idiomas y obtener certificaciones en alemán, italiano, inglés y español, con clases y tutorías personalizadas, presenciales y en línea.',
+      'Especialización en estudiantes con Necesidades Educativas Especiales (NEE), adaptando métodos, materiales y ritmo al perfil de cada uno.',
+      'Conversión de los requisitos de examen en planes de estudio estructurados y enseñanza de estrategias de aprendizaje personalizadas, para que cada estudiante comprenda su propio proceso de aprendizaje y estudie de forma más consciente y autónoma.',
     ],
   },
   {
@@ -71,8 +73,9 @@ export const experienceEs: CvEntry[] = [
     org: 'Universidad de Roma "Tor Vergata"',
     meta: ['Roma (Presencial)', '2016'],
     points: [
-      'Apoyo a estudiantes internacionales entrantes y salientes, en línea y en persona.',
-      'Gestión de comunicaciones, candidaturas y relaciones con las universidades asociadas.',
+      'Punto de contacto para los estudiantes Erasmus+ entrantes y salientes, con atención en línea y presencial durante toda su movilidad.',
+      'Gestión de las tareas administrativas de la oficina, incluidas las solicitudes de movilidad y la comunicación diaria con los estudiantes.',
+      'Relación con universidades asociadas de toda Europa para coordinar los intercambios de estudiantes.',
     ],
   },
   {

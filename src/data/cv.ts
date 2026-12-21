@@ -87,25 +87,25 @@ export const experience: CvEntry[] = [
     ],
   },
   {
-    role: 'L2 Managed Services Engineer & Technical Knowledge Manager',
+    role: 'L2 Collaboration & Communications Engineer',
     org: 'NTT DATA',
     meta: ['Madrid (Remote)', '2023 – 2025'],
     points: [
-      'Provide Level 2 technical support for Microsoft Teams, M365 and Azure environment, along with Cloud Voice infrastructure.',
-      'Troubleshoot complex issues related to Teams meetings, calling, integrations, network and cloud infrastructure, escalating to L3 or vendors when needed.',
-      'Monitor system health and performance, proactively identifying and addressing potential issues.',
-      'Collaborate with IT teams and vendors to implement changes or troubleshoot complex issues in Teams and Cloud Voice.',
-      'Manage knowledge base lifecycle: writing, reviewing and maintaining documentation, knowledge articles and troubleshooting guides.',
+      'Provide Level 2 support for the collaboration and communications services of a global leader in industrial technology, from Microsoft Teams and Cloud Voice infrastructure to the wider Microsoft 365 workplace, including identity, SharePoint and OneDrive.',
+      'Serve as Subject Matter Expert (SME) for Collaboration and Cloud Voice infrastructure, from call quality to voice routing and the underlying network, after a fast ramp-up backed by the MS-700 and MS-721 certifications.',
+      'Handle critical incidents within Incident Management, routinely collaborating with L3 teams and vendors on complex cases to restore service, and monitor service health to catch potential problems early.',
+      'Act as Knowledge Manager for Microsoft Teams, managing the knowledge base lifecycle: writing, reviewing and maintaining documentation, knowledge articles and troubleshooting guides to help the team resolve issues faster and more consistently.',
     ],
   },
   {
-    role: 'App/Cloud Support Associate',
+    role: 'Service Desk Analyst',
     org: 'Accenture',
     meta: ['Seville (Remote)', '2021 – 2023'],
     points: [
-      'Provide IT support in German, English, and Spanish via phone, email, and web.',
-      'Resolve incidents and service requests using ITSM tools following ITIL processes.',
-      'Skilled in Azure, Azure AD, Active Directory, Exchange, IaaS, Identity and Access Management, Intune, MFA, Microsoft 365, Networking, PaaS, PowerShell, SaaS, SAP, SCCM, Security & Compliance, Windows 10/11.',
+      'Serve as the first point of contact for the end users of a global leader in travel technology, providing omnichannel IT support (phone, chat, email and web) in four languages: German, English, Spanish and Italian.',
+      'Resolve incidents and service requests hands-on at first contact rather than routing calls, ramping up fast to rank among the service desk’s top performers in most months, with consistently outstanding CSAT and resolution volumes.',
+      'Troubleshoot a broad scope across hybrid cloud and on-premises environments and hybrid workplace setups, from networking, VPN and Cisco telephony to endpoints, VDI, disk encryption and legacy business applications, escalating to resolver teams only when needed.',
+      'Handle identity and access requests across Microsoft Entra ID (Azure AD) and Active Directory and support the Microsoft 365 and Azure ecosystems, keeping a hybrid workforce secure and productive.',
     ],
   },
   {
@@ -113,17 +113,19 @@ export const experience: CvEntry[] = [
     org: 'Idiomas Carlos V',
     meta: ['Seville (On Site)', '2021'],
     points: [
-      'Teach German for the Childcare Educator Program of the Lower Saxony Ministry of Labor.',
-      'Contribute to Erasmus+ KA2 project management.',
+      'Teach German to adult trainees of the Childcare Educator Program of the Lower Saxony Ministry of Labor, through an immersive pathway from beginner level (A1) to B1 (CEFR).',
+      'Prepare trainees for the B1 certificate needed to work in Germany’s childcare sector, achieving a 100% certification rate.',
+      'Contribute to the project management of an EU-funded Erasmus+ KA2 partnership, curating the project’s learning resources.',
     ],
   },
   {
-    role: 'Foreign Language Teacher',
+    role: 'Foreign Language Teacher & Trainer',
     org: 'Studiamo Insieme',
     meta: ['Rome (Hybrid)', '2019 – 2021'],
     points: [
-      'Teach and tutor in German, Italian, English, and Spanish in remote and on site settings.',
-      'Specialized in learners with Special Educational Needs.',
+      'Coach students and working professionals to pass language exams and earn certifications in German, Italian, English and Spanish, through tailored lessons and tutoring on site and online.',
+      'Specialized in learners with Special Educational Needs (SEN), adapting methods, materials and pace to each learner’s profile.',
+      'Turn exam requirements into structured study plans and teach tailored learning strategies, empowering each learner to understand their own learning process and study more consciously and autonomously.',
     ],
   },
   {
@@ -131,8 +133,9 @@ export const experience: CvEntry[] = [
     org: 'University of Rome "Tor Vergata"',
     meta: ['Rome (On Site)', '2016'],
     points: [
-      'Support incoming and outgoing international students both online and in person.',
-      'Manage communication, applications and liaise with partner universities.',
+      'Serve as the front-line contact for incoming and outgoing Erasmus+ students, assisting them online and in person throughout their mobility.',
+      'Handle the office’s administrative work, including mobility applications and day-to-day communication with students.',
+      'Liaise with partner universities across Europe to coordinate student exchanges.',
     ],
   },
   {

@@ -27,25 +27,25 @@ export const experienceDe: CvEntry[] = [
     ],
   },
   {
-    role: 'L2 Managed Services Engineer & Technical Knowledge Manager',
+    role: 'L2 Collaboration & Communications Engineer',
     org: 'NTT DATA',
     meta: ['Madrid (Remote)', '2023 – 2025'],
     points: [
-      'Technischer Support der Stufe 2 für Microsoft Teams, M365 und Azure-Umgebungen sowie für die Cloud-Voice-Infrastruktur.',
-      'Lösung komplexer Probleme bei Teams-Besprechungen, Anrufen, Integrationen, Netzwerk und Cloud-Infrastruktur, mit Eskalation an L3 oder Hersteller bei Bedarf.',
-      'Überwachung von Zustand und Leistung der Systeme sowie proaktive Identifizierung und Behebung potenzieller Probleme.',
-      'Zusammenarbeit mit IT-Teams und Herstellern zur Umsetzung von Änderungen oder Lösung komplexer Probleme in Teams und Cloud Voice.',
-      'Verwaltung des Lebenszyklus der Wissensdatenbank: Verfassen, Überprüfen und Pflegen von Dokumentation, Artikeln und Troubleshooting-Anleitungen.',
+      'Support der Stufe 2 für die Collaboration- und Kommunikationsdienste eines weltweit führenden Unternehmens der Industrietechnologie, von Microsoft Teams und der Cloud-Voice-Infrastruktur bis zum gesamten Microsoft-365-Arbeitsplatz, einschließlich Identitäten, SharePoint und OneDrive.',
+      'Subject Matter Expert (SME) für Collaboration und die Cloud-Voice-Infrastruktur – von Anrufqualität über Voice-Routing bis zum zugrunde liegenden Netzwerk – nach schneller Einarbeitung, untermauert durch die Zertifizierungen MS-700 und MS-721.',
+      'Bearbeitung kritischer Incidents im Incident-Management in regelmäßiger Zusammenarbeit mit L3-Teams und Herstellern bei komplexen Fällen zur Wiederherstellung des Service sowie Überwachung des Servicezustands, um potenzielle Probleme frühzeitig zu erkennen.',
+      'Knowledge Manager für Microsoft Teams mit Verantwortung für den Lebenszyklus der Wissensdatenbank: Verfassen, Überprüfen und Pflegen von Dokumentation, Artikeln und Troubleshooting-Anleitungen, damit das Team Probleme schneller und einheitlicher löst.',
     ],
   },
   {
-    role: 'App/Cloud Support Associate',
+    role: 'Service Desk Analyst',
     org: 'Accenture',
     meta: ['Sevilla (Remote)', '2021 – 2023'],
     points: [
-      'IT-Support auf Deutsch, Englisch und Spanisch per Telefon, E-Mail und Web.',
-      'Bearbeitung von Incidents und Serviceanfragen mit ITSM-Tools gemäß den ITIL-Prozessen.',
-      'Kompetent in Azure, Azure AD, Active Directory, Exchange, IaaS, Identity and Access Management, Intune, MFA, Microsoft 365, Networking, PaaS, PowerShell, SaaS, SAP, SCCM, Security and Compliance, Windows 10/11.',
+      'Erste Anlaufstelle für die Endanwender eines weltweit führenden Unternehmens der Reisetechnologie, mit Omnichannel-IT-Support (Telefon, Chat, E-Mail und Web) in vier Sprachen: Deutsch, Englisch, Spanisch und Italienisch.',
+      'Eigenständige Lösung von Incidents und Serviceanfragen im Erstkontakt statt bloßer Weiterleitung von Anrufen – nach schneller Einarbeitung in den meisten Monaten unter den leistungsstärksten Mitarbeitenden des Service Desks, mit durchweg herausragenden CSAT-Werten und Lösungsvolumina.',
+      'Breit gefächertes Troubleshooting in hybriden Cloud- und On-Premises-Umgebungen sowie hybriden Arbeitsplatz-Setups, von Netzwerk, VPN und Cisco-Telefonie bis zu Endgeräten, VDI, Festplattenverschlüsselung und Legacy-Geschäftsanwendungen, mit Eskalation an Fachteams nur bei Bedarf.',
+      'Abwicklung von Identitäts- und Zugriffsanfragen in Microsoft Entra ID (Azure AD) und Active Directory sowie Support für die Microsoft-365- und Azure-Ökosysteme, für eine sichere und produktive hybride Belegschaft.',
     ],
   },
   {
@@ -53,17 +53,19 @@ export const experienceDe: CvEntry[] = [
     org: 'Idiomas Carlos V',
     meta: ['Sevilla (Vor Ort)', '2021'],
     points: [
-      'Deutschunterricht für das Programm zur Erzieherausbildung des Arbeitsministeriums von Niedersachsen.',
-      'Mitwirkung am Management des Erasmus+-KA2-Projekts.',
+      'Deutschunterricht für erwachsene Teilnehmende des Programms zur Erzieherausbildung des Arbeitsministeriums von Niedersachsen, in einem immersiven Lernpfad vom Anfängerniveau (A1) bis B1 (GER).',
+      'Vorbereitung der Teilnehmenden auf das B1-Zertifikat, das sie für die Arbeit in der Kinderbetreuung in Deutschland benötigen, mit einer Zertifizierungsquote von 100 %.',
+      'Mitwirkung am Projektmanagement einer EU-geförderten Erasmus+-KA2-Partnerschaft mit Kuratierung der Lernressourcen des Projekts.',
     ],
   },
   {
-    role: 'Fremdsprachenlehrer',
+    role: 'Fremdsprachenlehrer & Sprachtrainer',
     org: 'Studiamo Insieme',
     meta: ['Rom (Hybrid)', '2019 – 2021'],
     points: [
-      'Unterricht und Betreuung von Schülern in Deutsch, Italienisch, Englisch und Spanisch, vor Ort und remote.',
-      'Spezialisierung auf Schüler mit sonderpädagogischem Förderbedarf.',
+      'Vorbereitung von Schülern und Berufstätigen auf Sprachprüfungen und Zertifikate in Deutsch, Italienisch, Englisch und Spanisch, mit maßgeschneidertem Unterricht und Tutoring vor Ort und online.',
+      'Spezialisierung auf Lernende mit sonderpädagogischem Förderbedarf, mit Anpassung von Methoden, Materialien und Tempo an das individuelle Profil.',
+      'Umsetzung von Prüfungsanforderungen in strukturierte Lernpläne und Vermittlung individueller Lernstrategien, damit alle Lernenden ihren eigenen Lernprozess verstehen und bewusster und selbstständiger lernen.',
     ],
   },
   {
@@ -71,8 +73,9 @@ export const experienceDe: CvEntry[] = [
     org: 'Universität Rom „Tor Vergata“',
     meta: ['Rom (Vor Ort)', '2016'],
     points: [
-      'Unterstützung ein- und ausgehender internationaler Studierender, online und persönlich.',
-      'Verwaltung von Kommunikation, Bewerbungen und Beziehungen zu Partneruniversitäten.',
+      'Anlaufstelle für ein- und ausgehende Erasmus+-Studierende, mit Betreuung online und persönlich während des gesamten Mobilitätsaufenthalts.',
+      'Erledigung der Verwaltungsaufgaben des Büros, darunter Mobilitätsbewerbungen und die tägliche Kommunikation mit den Studierenden.',
+      'Kontakt mit Partneruniversitäten in ganz Europa zur Koordination des Studierendenaustauschs.',
     ],
   },
   {

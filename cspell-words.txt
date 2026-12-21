@@ -121,6 +121,7 @@ wscript
 Cheatsheet
 skillset
 multifactor
+omnichannel
 collab
 Mgmt
 
@@ -166,11 +167,15 @@ Konnektoren
 Konversationeller
 Konversationsbots
 Korpora
+Kuratierung
 Lernnotizen
+Mobilitätsaufenthalts
+Mobilitätsbewerbungen
 monatiger
 Multiinstrumentalist
 netzwerkbezogene
 Notizensammlung
+Omnichannel
 parst
 Plattformverwaltung
 Recruitern
@@ -199,6 +204,7 @@ zertifizierungsbezogenen
 Zertifizierungskandidaten
 Zertifizierungsleitfaden
 Zertifizierungsmeilenstein
+Zertifizierungsquote
 Zertifizierungsvorbereitung
 Zertifizierungsziele
 
@@ -220,13 +226,16 @@ Familiarízate
 gamificado
 Geolocalizador
 Impartición
+inmersivo
 interfuncionales
 masterización
 medallón
 multiinstrumentales
 multiinstrumentista
+omnicanal
 puzle
 radiotelevisión
+resolutores
 semiestructurados
 terminológico
 valiosísima
@@ -238,7 +247,9 @@ abilitatori
 audioconferenza
 conversazionale
 conversazionali
+immersivo
 interfunzionali
+omnicanale
 polistrumentista
 proattiva
 proattivamente
