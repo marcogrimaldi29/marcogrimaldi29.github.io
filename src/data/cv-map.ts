@@ -82,10 +82,10 @@ export const cityNames: Record<Locale, Record<CityId, string>> = {
 // in cv.ts. An entry may belong to more than one city (Erasmus exchanges).
 export const experienceCities: CityId[][] = [
   ['coruna'], // Cloud Solution Architect — Concentrix
-  ['madrid'], // L2 Managed Services — NTT DATA
-  ['seville'], // App/Cloud Support — Accenture
+  ['madrid'], // L2 Collaboration & Communications Engineer — NTT DATA
+  ['seville'], // Service Desk Analyst — Accenture
   ['seville'], // German Teacher — Idiomas Carlos V
-  ['rome'], // Foreign Language Teacher — Studiamo Insieme
+  ['rome'], // Foreign Language Teacher & Trainer — Studiamo Insieme
   ['rome'], // Front Desk, Erasmus+ Office — Tor Vergata
   ['rome'], // Audio Engineer — Freelance
 ];
