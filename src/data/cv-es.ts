@@ -31,8 +31,8 @@ export const experienceEs: CvEntry[] = [
     org: 'NTT DATA',
     meta: ['Madrid (Remoto)', '2023 – 2025'],
     points: [
-      'Soporte de Nivel 2 para los servicios de colaboración y comunicaciones de un líder mundial en tecnología industrial, desde la infraestructura de Microsoft Teams y Cloud Voice hasta el ecosistema de puesto de trabajo de Microsoft 365, incluidos identidad, SharePoint y OneDrive.',
-      'Subject Matter Expert (SME) en soluciones de colaboración e infraestructura de Cloud Voice, desde la calidad de llamadas hasta el enrutamiento de voz y la red subyacente, tras una rápida curva de aprendizaje respaldada por las certificaciones MS-700 y MS-721.',
+      'Soporte de Nivel 2 para los servicios de colaboración y comunicaciones de un líder mundial en tecnología industrial, desde la infraestructura de Microsoft Teams y Cloud Voice hasta el ecosistema de puesto de trabajo de Microsoft 365.',
+      'Subject Matter Expert (SME) en soluciones de colaboración e infraestructura de Cloud Voice, con un amplio conocimiento que abarca desde la calidad de llamadas y el enrutamiento de voz hasta la red subyacente.',
       'Gestión de incidencias críticas dentro del proceso de Incident Management, colaborando habitualmente con equipos N3 y proveedores en casos complejos para restablecer el servicio, y supervisión del estado de los servicios para detectar a tiempo posibles problemas.',
       'Knowledge Manager de Microsoft Teams, con la gestión del ciclo de vida de la base de conocimiento: redacción, revisión y mantenimiento de documentación, artículos y guías de resolución de problemas para ayudar al equipo a resolver incidencias de forma más rápida y coherente.',
     ],
@@ -43,8 +43,8 @@ export const experienceEs: CvEntry[] = [
     meta: ['Sevilla (Remoto)', '2021 – 2023'],
     points: [
       'Primer punto de contacto para los usuarios finales de un líder mundial en tecnología para el sector de los viajes, con soporte de TI omnicanal (teléfono, chat, correo electrónico y web) en cuatro idiomas: alemán, inglés, español e italiano.',
-      'Resolución directa de incidencias y solicitudes de servicio en el primer contacto en lugar de limitarse a derivar llamadas: tras una rápida curva de aprendizaje, uno de los top performers del service desk la mayoría de los meses, con un CSAT y un volumen de tickets resueltos sobresalientes de forma constante.',
-      'Diagnóstico de problemas de amplio alcance en entornos híbridos cloud y on-premises y en configuraciones de trabajo híbrido, desde redes, VPN y telefonía de Cisco hasta endpoints, VDI, cifrado de disco y aplicaciones corporativas heredadas, con escalado a los equipos resolutores solo cuando es necesario.',
+      'Resolución de incidencias y solicitudes de servicio dentro de procesos ITSM basados en ITIL, como uno de los top performers del service desk la mayoría de los meses, con un CSAT y un volumen de tickets resueltos sobresalientes de forma constante.',
+      'Diagnóstico de problemas de amplio alcance en entornos híbridos cloud y on-premises y en configuraciones de trabajo híbrido, desde redes, VPN y telefonía de Cisco hasta endpoints, VDI, cifrado de disco y aplicaciones corporativas heredadas.',
       'Atención de solicitudes de identidad y acceso en Microsoft Entra ID (Azure AD) y Active Directory y soporte de los ecosistemas de Microsoft 365 y Azure, para mantener una plantilla híbrida segura y productiva.',
     ],
   },
@@ -53,7 +53,7 @@ export const experienceEs: CvEntry[] = [
     org: 'Idiomas Carlos V',
     meta: ['Sevilla (Presencial)', '2021'],
     points: [
-      'Docencia de alemán a alumnos adultos del programa de Educador Infantil del Ministerio de Trabajo de Baja Sajonia, en un itinerario inmersivo desde el nivel principiante (A1) hasta el B1 (MCER).',
+      'Docencia de alemán a alumnos adultos del programa de Educador Infantil del Ministerio de Trabajo de Baja Sajonia, en un itinerario inmersivo desde el A1 hasta el B1 (MCER).',
       'Preparación de los alumnos para el certificado B1 necesario para trabajar en el sector de la educación infantil en Alemania, con una tasa de certificación del 100%.',
       'Contribución a la gestión de un proyecto de cooperación Erasmus+ KA2 financiado por la UE, con la curación de los recursos didácticos del proyecto.',
     ],
@@ -63,8 +63,8 @@ export const experienceEs: CvEntry[] = [
     org: 'Studiamo Insieme',
     meta: ['Roma (Híbrido)', '2019 – 2021'],
     points: [
-      'Preparación de estudiantes y profesionales para aprobar exámenes de idiomas y obtener certificaciones en alemán, italiano, inglés y español, con clases y tutorías personalizadas, presenciales y en línea.',
-      'Especialización en estudiantes con Necesidades Educativas Especiales (NEE), adaptando métodos, materiales y ritmo al perfil de cada uno.',
+      'Preparación de estudiantes y profesionales para aprobar exámenes de idiomas y obtener certificaciones en alemán, italiano, inglés y español, con clases y tutorías personalizadas, presenciales y en línea, y una tasa de éxito del 100% en los objetivos de los alumnos.',
+      'Docencia a estudiantes con perfiles diversos, incluidas Necesidades Educativas Especiales (NEE) y diversidad funcional, adaptando métodos, materiales y ritmo a cada uno gracias a una formación en el ámbito educativo.',
       'Conversión de los requisitos de examen en planes de estudio estructurados y enseñanza de estrategias de aprendizaje personalizadas, para que cada estudiante comprenda su propio proceso de aprendizaje y estudie de forma más consciente y autónoma.',
     ],
   },
@@ -79,13 +79,13 @@ export const experienceEs: CvEntry[] = [
     ],
   },
   {
-    role: 'Técnico de Sonido y Músico',
+    role: 'Ingeniero de Sonido y Músico',
     org: 'Freelance',
     meta: ['Roma (Presencial)', '2010 – 2018'],
     points: [
-      'Preparación, organización y gestión de los aspectos técnicos y organizativos de eventos musicales en directo, de principio a fin.',
-      'Actuación en espectáculos artísticos y multiinstrumentales en eventos de entretenimiento.',
+      'Planificación, organización, montaje, operación y mantenimiento de sistemas de sonido en entornos diversos: teatros, emisoras de radio, estudios de grabación, eventos al aire libre y salas de música.',
       'Grabación, mezcla y masterización de pistas de audio en estudio.',
+      'Músico multiinstrumentista en distintos proyectos musicales, desde pequeñas salas hasta grandes recintos con miles de asistentes.',
     ],
   },
 ];

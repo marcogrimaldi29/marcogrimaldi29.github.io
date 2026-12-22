@@ -31,8 +31,8 @@ export const experienceIt: CvEntry[] = [
     org: 'NTT DATA',
     meta: ['Madrid (Remoto)', '2023 – 2025'],
     points: [
-      'Supporto di Livello 2 per i servizi di collaborazione e comunicazione di un leader globale della tecnologia industriale, dall’infrastruttura Microsoft Teams e Cloud Voice fino all’ecosistema di workplace Microsoft 365, inclusi identità, SharePoint e OneDrive.',
-      'Subject Matter Expert (SME) per le soluzioni di Collaboration e l’infrastruttura Cloud Voice, dalla qualità delle chiamate al routing vocale fino alla rete sottostante, dopo un rapido percorso di crescita supportato dalle certificazioni MS-700 e MS-721.',
+      'Supporto di Livello 2 per i servizi di collaborazione e comunicazione di un leader globale della tecnologia industriale, dall’infrastruttura Microsoft Teams e Cloud Voice fino all’ecosistema di workplace Microsoft 365.',
+      'Subject Matter Expert (SME) per le soluzioni di Collaboration e l’infrastruttura Cloud Voice, con un’ampia competenza che spazia dalla qualità delle chiamate e dal routing vocale fino alla rete sottostante.',
       'Gestione degli incident critici nell’ambito dell’Incident Management, in stretta collaborazione con team L3 e vendor sui casi complessi per ripristinare il servizio, e monitoraggio dello stato dei servizi per intercettare per tempo potenziali problemi.',
       'Knowledge Manager per Microsoft Teams, con la gestione del ciclo di vita della knowledge base: scrittura, revisione e manutenzione di documentazione, articoli e guide di troubleshooting per aiutare il team a risolvere i problemi in modo più rapido e uniforme.',
     ],
@@ -43,8 +43,8 @@ export const experienceIt: CvEntry[] = [
     meta: ['Siviglia (Remoto)', '2021 – 2023'],
     points: [
       'Primo punto di contatto per gli utenti finali di un leader globale della tecnologia per il settore dei viaggi, con supporto IT omnicanale (telefono, chat, email e web) in quattro lingue: tedesco, inglese, spagnolo e italiano.',
-      'Risoluzione diretta di incident e richieste di servizio al primo contatto anziché il semplice smistamento delle chiamate: dopo una rapida curva di apprendimento, tra i top performer del service desk nella maggior parte dei mesi, con CSAT e volumi di ticket risolti costantemente eccellenti.',
-      'Troubleshooting a 360 gradi in ambienti ibridi cloud e on-premises e in configurazioni per il lavoro ibrido, da rete, VPN e telefonia Cisco fino a endpoint, VDI, crittografia del disco e applicazioni aziendali legacy, con escalation ai team di competenza solo quando necessario.',
+      'Risoluzione di incident e richieste di servizio secondo processi ITSM basati su ITIL, tra i top performer del service desk nella maggior parte dei mesi, con CSAT e volumi di ticket risolti costantemente eccellenti.',
+      'Troubleshooting a 360 gradi in ambienti ibridi cloud e on-premises e in configurazioni per il lavoro ibrido, da rete, VPN e telefonia Cisco fino a endpoint, VDI, crittografia del disco e applicazioni aziendali legacy.',
       'Gestione delle richieste di identità e accesso su Microsoft Entra ID (Azure AD) e Active Directory e supporto agli ecosistemi Microsoft 365 e Azure, per una forza lavoro ibrida sicura e produttiva.',
     ],
   },
@@ -53,7 +53,7 @@ export const experienceIt: CvEntry[] = [
     org: 'Idiomas Carlos V',
     meta: ['Siviglia (In sede)', '2021'],
     points: [
-      'Insegnamento del tedesco ad allievi adulti del programma di Educatore per l’infanzia del Ministero del Lavoro della Bassa Sassonia, lungo un percorso immersivo dal livello principiante (A1) al B1 (QCER).',
+      'Insegnamento del tedesco ad allievi adulti del programma di Educatore per l’infanzia del Ministero del Lavoro della Bassa Sassonia, lungo un percorso immersivo dall’A1 al B1 (QCER).',
       'Preparazione dei corsisti al certificato B1 necessario per lavorare nei servizi per l’infanzia in Germania, con un tasso di certificazione del 100%.',
       'Contributo alla gestione di un partenariato Erasmus+ KA2 finanziato dall’UE, con la cura delle risorse didattiche del progetto.',
     ],
@@ -63,8 +63,8 @@ export const experienceIt: CvEntry[] = [
     org: 'Studiamo Insieme',
     meta: ['Roma (Ibrido)', '2019 – 2021'],
     points: [
-      'Preparazione di studenti e professionisti al superamento di esami linguistici e al conseguimento di certificazioni in tedesco, italiano, inglese e spagnolo, con lezioni e tutoraggio personalizzati in presenza e online.',
-      'Specializzazione in studenti con Bisogni Educativi Speciali (BES), adattando metodi, materiali e ritmi al profilo di ciascuno.',
+      'Preparazione di studenti e professionisti al superamento di esami linguistici e al conseguimento di certificazioni in tedesco, italiano, inglese e spagnolo, con lezioni e tutoraggio personalizzati in presenza e online e un tasso di successo del 100% sugli obiettivi degli studenti.',
+      'Insegnamento a studenti con profili diversi, inclusi Bisogni Educativi Speciali (BES) e diversità funzionale, adattando metodi, materiali e ritmi a ciascuno, forte di una formazione in ambito didattico.',
       'Trasformazione dei requisiti d’esame in piani di studio strutturati e insegnamento di strategie di apprendimento personalizzate, per aiutare ogni studente a comprendere il proprio processo di apprendimento e a studiare in modo più consapevole e autonomo.',
     ],
   },
@@ -79,13 +79,13 @@ export const experienceIt: CvEntry[] = [
     ],
   },
   {
-    role: 'Tecnico del Suono & Musicista',
+    role: 'Fonico & Musicista',
     org: 'Freelance',
     meta: ['Roma (In sede)', '2010 – 2018'],
     points: [
-      'Preparazione, organizzazione e gestione degli aspetti tecnici e organizzativi di eventi musicali dal vivo, dall’inizio alla fine.',
-      'Esibizioni in spettacoli artistici e multi-strumentali in eventi di intrattenimento.',
+      'Pianificazione, organizzazione, allestimento, gestione operativa e manutenzione di impianti audio in contesti diversi: teatri, emittenti radiofoniche, studi di registrazione, eventi all’aperto e club musicali.',
       'Registrazione, missaggio e mastering di tracce audio in studio.',
+      'Musicista polistrumentista in diversi progetti musicali, dai piccoli club ai grandi palchi con migliaia di spettatori.',
     ],
   },
 ];

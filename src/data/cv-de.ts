@@ -31,8 +31,8 @@ export const experienceDe: CvEntry[] = [
     org: 'NTT DATA',
     meta: ['Madrid (Remote)', '2023 – 2025'],
     points: [
-      'Support der Stufe 2 für die Collaboration- und Kommunikationsdienste eines weltweit führenden Unternehmens der Industrietechnologie, von Microsoft Teams und der Cloud-Voice-Infrastruktur bis zum gesamten Microsoft-365-Arbeitsplatz, einschließlich Identitäten, SharePoint und OneDrive.',
-      'Subject Matter Expert (SME) für Collaboration und die Cloud-Voice-Infrastruktur – von Anrufqualität über Voice-Routing bis zum zugrunde liegenden Netzwerk – nach schneller Einarbeitung, untermauert durch die Zertifizierungen MS-700 und MS-721.',
+      'Support der Stufe 2 für die Collaboration- und Kommunikationsdienste eines weltweit führenden Unternehmens der Industrietechnologie, von Microsoft Teams und der Cloud-Voice-Infrastruktur bis zum gesamten Microsoft-365-Arbeitsplatz.',
+      'Subject Matter Expert (SME) für Collaboration und die Cloud-Voice-Infrastruktur mit breitem Fachwissen – von Anrufqualität und Voice-Routing bis zum zugrunde liegenden Netzwerk.',
       'Bearbeitung kritischer Incidents im Incident-Management in regelmäßiger Zusammenarbeit mit L3-Teams und Herstellern bei komplexen Fällen zur Wiederherstellung des Service sowie Überwachung des Servicezustands, um potenzielle Probleme frühzeitig zu erkennen.',
       'Knowledge Manager für Microsoft Teams mit Verantwortung für den Lebenszyklus der Wissensdatenbank: Verfassen, Überprüfen und Pflegen von Dokumentation, Artikeln und Troubleshooting-Anleitungen, damit das Team Probleme schneller und einheitlicher löst.',
     ],
@@ -43,8 +43,8 @@ export const experienceDe: CvEntry[] = [
     meta: ['Sevilla (Remote)', '2021 – 2023'],
     points: [
       'Erste Anlaufstelle für die Endanwender eines weltweit führenden Unternehmens der Reisetechnologie, mit Omnichannel-IT-Support (Telefon, Chat, E-Mail und Web) in vier Sprachen: Deutsch, Englisch, Spanisch und Italienisch.',
-      'Eigenständige Lösung von Incidents und Serviceanfragen im Erstkontakt statt bloßer Weiterleitung von Anrufen – nach schneller Einarbeitung in den meisten Monaten unter den leistungsstärksten Mitarbeitenden des Service Desks, mit durchweg herausragenden CSAT-Werten und Lösungsvolumina.',
-      'Breit gefächertes Troubleshooting in hybriden Cloud- und On-Premises-Umgebungen sowie hybriden Arbeitsplatz-Setups, von Netzwerk, VPN und Cisco-Telefonie bis zu Endgeräten, VDI, Festplattenverschlüsselung und Legacy-Geschäftsanwendungen, mit Eskalation an Fachteams nur bei Bedarf.',
+      'Lösung von Incidents und Serviceanfragen in ITIL-basierten ITSM-Prozessen – in den meisten Monaten unter den leistungsstärksten Mitarbeitenden des Service Desks, mit durchweg herausragenden CSAT-Werten und Lösungsvolumina.',
+      'Breit gefächertes Troubleshooting in hybriden Cloud- und On-Premises-Umgebungen sowie hybriden Arbeitsplatz-Setups, von Netzwerk, VPN und Cisco-Telefonie bis zu Endgeräten, VDI, Festplattenverschlüsselung und Legacy-Geschäftsanwendungen.',
       'Abwicklung von Identitäts- und Zugriffsanfragen in Microsoft Entra ID (Azure AD) und Active Directory sowie Support für die Microsoft-365- und Azure-Ökosysteme, für eine sichere und produktive hybride Belegschaft.',
     ],
   },
@@ -53,7 +53,7 @@ export const experienceDe: CvEntry[] = [
     org: 'Idiomas Carlos V',
     meta: ['Sevilla (Vor Ort)', '2021'],
     points: [
-      'Deutschunterricht für erwachsene Teilnehmende des Programms zur Erzieherausbildung des Arbeitsministeriums von Niedersachsen, in einem immersiven Lernpfad vom Anfängerniveau (A1) bis B1 (GER).',
+      'Deutschunterricht für erwachsene Teilnehmende des Programms zur Erzieherausbildung des Arbeitsministeriums von Niedersachsen, in einem immersiven Lernpfad von A1 bis B1 (GER).',
       'Vorbereitung der Teilnehmenden auf das B1-Zertifikat, das sie für die Arbeit in der Kinderbetreuung in Deutschland benötigen, mit einer Zertifizierungsquote von 100 %.',
       'Mitwirkung am Projektmanagement einer EU-geförderten Erasmus+-KA2-Partnerschaft mit Kuratierung der Lernressourcen des Projekts.',
     ],
@@ -63,8 +63,8 @@ export const experienceDe: CvEntry[] = [
     org: 'Studiamo Insieme',
     meta: ['Rom (Hybrid)', '2019 – 2021'],
     points: [
-      'Vorbereitung von Schülern und Berufstätigen auf Sprachprüfungen und Zertifikate in Deutsch, Italienisch, Englisch und Spanisch, mit maßgeschneidertem Unterricht und Tutoring vor Ort und online.',
-      'Spezialisierung auf Lernende mit sonderpädagogischem Förderbedarf, mit Anpassung von Methoden, Materialien und Tempo an das individuelle Profil.',
+      'Vorbereitung von Schülern und Berufstätigen auf Sprachprüfungen und Zertifikate in Deutsch, Italienisch, Englisch und Spanisch, mit maßgeschneidertem Unterricht und Tutoring vor Ort und online und einer Erfolgsquote von 100 % bei den Zielen der Lernenden.',
+      'Unterricht für Lernende mit unterschiedlichen Profilen, einschließlich sonderpädagogischen Förderbedarfs und funktionaler Vielfalt, mit Anpassung von Methoden, Materialien und Tempo an jede Person auf Basis einer pädagogischen Ausbildung.',
       'Umsetzung von Prüfungsanforderungen in strukturierte Lernpläne und Vermittlung individueller Lernstrategien, damit alle Lernenden ihren eigenen Lernprozess verstehen und bewusster und selbstständiger lernen.',
     ],
   },
@@ -79,13 +79,13 @@ export const experienceDe: CvEntry[] = [
     ],
   },
   {
-    role: 'Tontechniker & Musiker',
+    role: 'Toningenieur & Musiker',
     org: 'Freiberuflich',
     meta: ['Rom (Vor Ort)', '2010 – 2018'],
     points: [
-      'Vorbereitung, Organisation und Steuerung der technischen und organisatorischen Aspekte von Live-Musikveranstaltungen von Anfang bis Ende.',
-      'Auftritte bei künstlerischen und Multi-Instrumentalshows bei Unterhaltungsveranstaltungen.',
+      'Planung, Organisation, Aufbau, Betrieb und Wartung tontechnischer Anlagen in unterschiedlichen Umgebungen: Theater, Radiosender, Tonstudios, Open-Air-Veranstaltungen und Musikclubs.',
       'Aufnahme, Mischung und Mastering von Audiotracks im Studio.',
+      'Multiinstrumentalist in verschiedenen Musikprojekten, von kleinen Clubs bis zu großen Spielstätten mit Tausenden von Zuschauern.',
     ],
   },
 ];
