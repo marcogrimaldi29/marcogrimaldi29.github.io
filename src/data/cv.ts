@@ -91,8 +91,8 @@ export const experience: CvEntry[] = [
     org: 'NTT DATA',
     meta: ['Madrid (Remote)', '2023 – 2025'],
     points: [
-      'Provide Level 2 support for the collaboration and communications services of a global leader in industrial technology, from Microsoft Teams and Cloud Voice infrastructure to the wider Microsoft 365 workplace, including identity, SharePoint and OneDrive.',
-      'Serve as Subject Matter Expert (SME) for Collaboration and Cloud Voice infrastructure, from call quality to voice routing and the underlying network, after a fast ramp-up backed by the MS-700 and MS-721 certifications.',
+      'Provide Level 2 support for the collaboration and communications services of a global leader in industrial technology, from Microsoft Teams and Cloud Voice infrastructure to the wider Microsoft 365 workplace.',
+      'Serve as Subject Matter Expert (SME) for Collaboration and Cloud Voice infrastructure, with broad expertise from call quality and voice routing to the underlying network.',
       'Handle critical incidents within Incident Management, routinely collaborating with L3 teams and vendors on complex cases to restore service, and monitor service health to catch potential problems early.',
       'Act as Knowledge Manager for Microsoft Teams, managing the knowledge base lifecycle: writing, reviewing and maintaining documentation, knowledge articles and troubleshooting guides to help the team resolve issues faster and more consistently.',
     ],
@@ -103,8 +103,8 @@ export const experience: CvEntry[] = [
     meta: ['Seville (Remote)', '2021 – 2023'],
     points: [
       'Serve as the first point of contact for the end users of a global leader in travel technology, providing omnichannel IT support (phone, chat, email and web) in four languages: German, English, Spanish and Italian.',
-      'Resolve incidents and service requests hands-on at first contact rather than routing calls, ramping up fast to rank among the service desk’s top performers in most months, with consistently outstanding CSAT and resolution volumes.',
-      'Troubleshoot a broad scope across hybrid cloud and on-premises environments and hybrid workplace setups, from networking, VPN and Cisco telephony to endpoints, VDI, disk encryption and legacy business applications, escalating to resolver teams only when needed.',
+      'Resolve incidents and service requests within ITIL-based ITSM processes, ranking among the service desk’s top performers in most months with consistently outstanding CSAT and resolution volumes.',
+      'Troubleshoot a broad range of issues across hybrid cloud and on-premises environments and hybrid workplace setups, from networking, VPN and Cisco telephony to endpoints, VDI, disk encryption and legacy business applications.',
       'Handle identity and access requests across Microsoft Entra ID (Azure AD) and Active Directory and support the Microsoft 365 and Azure ecosystems, keeping a hybrid workforce secure and productive.',
     ],
   },
@@ -113,7 +113,7 @@ export const experience: CvEntry[] = [
     org: 'Idiomas Carlos V',
     meta: ['Seville (On Site)', '2021'],
     points: [
-      'Teach German to adult trainees of the Childcare Educator Program of the Lower Saxony Ministry of Labor, through an immersive pathway from beginner level (A1) to B1 (CEFR).',
+      'Teach German to adult trainees of the Childcare Educator Program of the Lower Saxony Ministry of Labor, through an immersive pathway from A1 to B1 (CEFR).',
       'Prepare trainees for the B1 certificate needed to work in Germany’s childcare sector, achieving a 100% certification rate.',
       'Contribute to the project management of an EU-funded Erasmus+ KA2 partnership, curating the project’s learning resources.',
     ],
@@ -123,8 +123,8 @@ export const experience: CvEntry[] = [
     org: 'Studiamo Insieme',
     meta: ['Rome (Hybrid)', '2019 – 2021'],
     points: [
-      'Coach students and working professionals to pass language exams and earn certifications in German, Italian, English and Spanish, through tailored lessons and tutoring on site and online.',
-      'Specialized in learners with Special Educational Needs (SEN), adapting methods, materials and pace to each learner’s profile.',
+      'Coach students and working professionals to pass language exams and earn certifications in German, Italian, English and Spanish through tailored lessons and tutoring on site and online, with a 100% success rate on learners’ goals.',
+      'Teach learners with diverse profiles, including Special Educational Needs (SEN) and functional diversity, drawing on a background in education to adapt methods, materials and pace to each learner.',
       'Turn exam requirements into structured study plans and teach tailored learning strategies, empowering each learner to understand their own learning process and study more consciously and autonomously.',
     ],
   },
@@ -143,9 +143,9 @@ export const experience: CvEntry[] = [
     org: 'Freelance',
     meta: ['Rome (On Site)', '2010 – 2018'],
     points: [
-      'Prepare, organize and manage the technical and organizational aspects of musical live events from onset to completion.',
-      'Perform artistic and multi-instrumental shows at entertainment events.',
+      'Plan, organize, set up, operate and maintain technical audio systems across diverse environments: theaters, radio stations, studios, open-air events and music clubs.',
       'Record, mix and master audio tracks in studio settings.',
+      'Perform as a multi-instrumentalist in various music projects, from small clubs to large venues with thousands of attendees.',
     ],
   },
 ];
